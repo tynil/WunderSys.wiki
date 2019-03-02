@@ -17,4 +17,8 @@ If you use Concoctions do `wconfig usetransmutation` false, if Transmutation the
 * `swp <profile_name>` - Switch profiles
 * `defup <profile_name>` - Switch profiles and raise defup defences.
 
+**As of 1.2.1:**
+* `wconfig profile resetaffs <class> <profile>` - Reset the aff priority changes for this class/profile to the system defaults
+* `wconfig profile resetaffs all [confirm]` - Reset the aff priority changes ALL classes and profiles to the system defaults. Use without CONFIRM first to do a dry run to see what would change, without actually changing priorities.
+
 Typically, you'll want to create a new profile. Configure your keepup/defup defences (`wshow keepup/defup`). Then move your priorities around in `wshow defprio`.
