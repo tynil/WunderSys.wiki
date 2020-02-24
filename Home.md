@@ -1,2 +1,5 @@
 Welcome to the WunderSys wiki!
 TODO: Would be nice to move some of the information from https://dl.dropboxusercontent.com/u/6980966/ServersideSystem/index.html to here, so I can update it with some of the new function additions.
+
+For Now:
+http://zpaav.github.io/WunderSys/index.html
